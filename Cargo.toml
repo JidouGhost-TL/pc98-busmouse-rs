@@ -1,0 +1,21 @@
+[package]
+name = "pc98-busmouse"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of the NEC PC-98 bus mouse interface (Intel i8255A PPI at 0x7FD9..0x7FDF, 0xBFDB IRQ timer) and INT 33h mouse driver state machine"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/pc98-busmouse-rs"
+homepage = "https://github.com/JidouGhost-TL/pc98-busmouse-rs"
+keywords = ["pc98", "bus-mouse", "i8255", "int33", "emulator"]
+categories = ["emulators", "hardware-support", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = []
+
+[dev-dependencies]
